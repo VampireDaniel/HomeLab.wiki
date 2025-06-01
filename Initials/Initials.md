@@ -5,7 +5,7 @@
 Creating a home AI lab has always been a dream of mine. With the rise of generative AI, running models locally on enterprise-grade hardware is not only practical but also incredibly powerful. In this blog, I share my journey of building a home AI lab using three refurbished Dell PowerEdge R730xd servers, a 9U cabinet, a TP-Link switch, etc.
 
 
-![Dell R730xd Open](https://github.com/VampireDaniel/HomeLab/tree/main/Initials/img/converted/racks_cabinets.png)
+[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/cabinet.png|alt=cabinet]]
 
 
 ---
