@@ -5,7 +5,7 @@
 Creating a home AI lab has always been a dream of mine. With the rise of generative AI, running models locally on enterprise-grade hardware is not only practical but also incredibly powerful. In this blog, I share my journey of building a home AI lab using three refurbished Dell PowerEdge R730xd servers, a 9U cabinet, a TP-Link switch, etc.
 
 
-[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/cabinet.png]]
+[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/racks_cabinets.png]]
 
 
 ---
@@ -16,7 +16,7 @@ Creating a home AI lab has always been a dream of mine. With the rise of generat
 
 The servers are housed in a custom 9U cabinet with Fans on top and bottom and with full acoustic dampening to reduce noise. Meanwhile having 10A 2000W PDU installed.
 
-![Rack Cabinet](https://github.com/VampireDaniel/HomeLab/tree/main/Initials/img/converted/cabinet.png)
+[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/cabinet.png]]
 
 ### 1. **Dell PowerEdge R730xd Servers**
 
@@ -30,27 +30,27 @@ Each unit has:
 * PCIe slots for GPU or network expansion
 * Redundant power supplies
 
-![Dell R730xd](https://github.com/VampireDaniel/HomeLab/tree/main/Initials/img/converted/r730xd.png)
+[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/r730xd.png]]
 
 ### 2. **Hard Drives**
 
 I collected multiple Dell Enterprise Plus SAS hard drives and mounted them on sleds. These will be used to create RAID volumes for both performance and redundancy.
 
-![HDD Lineup](https://github.com/VampireDaniel/HomeLab/tree/main/Initials/img/converted/harddrives.png)
+[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/harddrives.png]]
 
 
 ### 3. **Networking**
 
 A TP-Link managed switch connects all servers together. I've configured it to use VLANs to isolate traffic types later.
 
-![Switch Setup](https://github.com/VampireDaniel/HomeLab/tree/main/Initials/img/converted/switch2.png)
+[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/switch2.png]]
 
 
 ### 5. Old Monitor with VGA Setup
 
 I also spent some time setting up an old Dell monitor using a VGA cable. This helped tremendously during BIOS updates and OS installations before the remote access tools were fully configured.
 
-![VGA Monitor](https://github.com/VampireDaniel/HomeLab/tree/main/Initials/img/converted/vga.png)
+[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/vga.png]]
 
 ---
 
@@ -73,7 +73,7 @@ sudo dd if=ubuntu-22.04.2-desktop-amd64.dmg of=/dev/rdiskN bs=1m
 
 Before installing the OS, I updated the BIOS and iDRAC firmware to the latest version.
 
-![BIOS Update](https://github.com/VampireDaniel/HomeLab/tree/main/Initials/img/converted/bios.png)
+[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/bios.png]]
 
 iDRAC was accessed via IP `192.168.3.x`, and Dell's Lifecycle Controller handled the BIOS update using a local ISO.
 
@@ -84,11 +84,11 @@ Besides, choose your perference with **RAID Configuration**
 
 I chose Ubuntu 22.04 LTS as the base OS, why 22.04?, due to the RDP has been support by default. It offers excellent compatibility with AI frameworks like PyTorch, TensorFlow, and Docker/K8s environments.
 
-![Ubuntu Boot](https://github.com/VampireDaniel/HomeLab/tree/main/Initials/img/converted/setup.png)
+[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/setup.png]]
 
 Installation proceeded smoothly using a bootable USB, with the system showing both iDRAC console and local monitor for redundancy.
 
-![Installation Complete](https://github.com/VampireDaniel/HomeLab/tree/main/Initials/img/converted/installos.png)
+[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/installos.png]]
 
 ---
 
@@ -98,14 +98,14 @@ Installation proceeded smoothly using a bootable USB, with the system showing bo
 
 * I will also integrate a temperature sensor to monitor the temperature of Cabinet in real time. Based on different temperature thresholds, to automatically adjust the fan speed to ensure optimal cooling and energy efficiency.
 
-![Auto Fans](https://github.com/VampireDaniel/HomeLab/tree/main/Initials/img/converted/temperature.png)
+[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/temperature.png]]
 
 
 ### 1. **Networking and Access**
 
 * Setup OpenVPN tunnel to home network extendable.
 
-![Networking](https://github.com/VampireDaniel/HomeLab/tree/main/Initials/img/converted/networking.png)
+[[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/networking.png]]
 
 ### 2. **Graph Cards**
 
