@@ -103,7 +103,7 @@ Installation proceeded smoothly using a bootable USB, with the system showing bo
 
 ### 1. **Networking and Access**
 
-* Setup OpenVPN tunnel to home network extendable.
+* Setup OpenVPN tunnel to make home network extendable.
 
 [[https://github.com/VampireDaniel/HomeLab/blob/main/Initials/img/converted/networking.png]]
 
