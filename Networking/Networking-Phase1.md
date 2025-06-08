@@ -178,8 +178,6 @@ Then from other devices within same local network can visit the demo site
 
 [[https://github.com/VampireDaniel/HomeLab/blob/main/Networking/img/website-1.png]]
 
-[[https://github.com/VampireDaniel/HomeLab/blob/main/Networking/img/website-2.png]]
-
 
 ## In next phase
 
