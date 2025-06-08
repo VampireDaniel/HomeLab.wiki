@@ -136,9 +136,9 @@ tls-version-min 1.2
 reneg-sec 604800
 # Set the verbosity level of log output (3 = moderate detail)
 verb 3
-# Send client metadata (OS, version, etc.) to server
+# Send client metadata to server
 push-peer-info
-# Enable LZO compression (⚠️ deprecated; avoid unless absolutely needed)
+# Enable LZO compression
 comp-lzo yes
 
 <ca>
