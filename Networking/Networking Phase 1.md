@@ -184,4 +184,5 @@ Then from other devices within same local network can visit the demo site
 ## In Next Phase
 
 
-I will configure my laptop to establish secure remote connections from external networks, allowing remote management of the AI lab over the internet.
+I will configure the SDN to support for the secure remote connections from external networks, allowing remote management of the AI lab over the internet.
+
