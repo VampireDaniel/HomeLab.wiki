@@ -179,7 +179,9 @@ Then from other devices within same local network can visit the demo site
 [[https://github.com/VampireDaniel/HomeLab/blob/main/Networking/img/website-1.png]]
 
 
-## In next phase
+---
+
+## In Next Phase
 
 
 I will configure my laptop to establish secure remote connections from external networks, allowing remote management of the AI lab over the internet.
