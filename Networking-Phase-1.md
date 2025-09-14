@@ -6,7 +6,7 @@ As part of my home AI lab project, I designed and implemented a secure and funct
 
 ## Current Network Architecture - Completed 
 
-[[https://github.com/VampireDaniel/HomeLab/blob/main/Networking/img/current-network.png]]
+![Alt text](https://github.com/VampireDaniel/HomeLab/blob/main/Networking/img/current-network.png)
 
 
 ---
