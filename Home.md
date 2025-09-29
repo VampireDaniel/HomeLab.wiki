@@ -5,7 +5,7 @@
 
 ## 📋 Table of Contents
 - [Introduction](#introduction)
-- [Initials](#initials)
+- [Completed Chapters](#completed-chapters)
 - [Future Plans](#future-plans)
 - [License](#license)
 
@@ -14,28 +14,45 @@
 Creating a home AI lab has always been a dream of mine. With the rise of generative AI, running models locally on enterprise-grade hardware is not only practical but also incredibly powerful. In this blog, I share my journey of building a home AI lab using three refurbished Dell PowerEdge R730xd servers, a 9U cabinet, a TP-Link switch, and more.
 
 
-## 🚀 Initials
+## ✅ Completed Chapters
 
-### ⏳ Kick-off Journey
-- **Hardware Setup**
-- **Initial Configuration**
+### 🏗️ 0. Initials - Hardware Foundation
+- **[0. Initials](0.-Initials.md)** - Building My Home AI Lab with Dell PowerEdge Servers
+  - Hardware setup with Dell PowerEdge R730xd servers
+  - 9U rack cabinet configuration
+  - Ubuntu installation and BIOS updates
+  - Future plans for auto fans and GPU integration
+
+### 🌐 1. Networking - Secure Infrastructure  
+- **[1. Networking Phase I](1.%20Networking/1.%20Networking%20Phase%20I.md)** - Building a Secure and Extendable Networking Layer
+  - OpenVPN server setup and configuration
+  - Certificate management and security
+  - Firewall configuration for VPN access
+  - Client configuration and testing
+
+- **[1. Networking Phase II](1.%20Networking/1.%20Networking%20Phase%20II.md)** - Advanced Network Configuration
+  - External network access setup
+  - Static routing configuration
+  - Final network architecture implementation
 
 
 ## 🔮 Future Plans
 
-This is just the beginning. In future blog posts, I'll share:
+### 🚧 In Progress
+- **[2. AI Foundation](2.%20AI%20Foundation/2.%20AI%20Foundation.md)** - Coming Soon
+  - GPU integration and configuration
+  - AI framework setup and optimization
+  - Model training infrastructure
 
-### 🎮 Hardware Upgrades
-- My upgrade journey with multiple NVIDIA Tesla P40 GPU for racks for AI acceleration
 
 ### 🤖 AI Development
 - How I plan to manufacture and train self-developed models for various purposes
 
 ### 🔍 Real AI Use Cases Practice
+- Building a local knowledge base with GUI, chatbot, and workflow support
+- Computer vision models for complex move recognition in specific domains
 - Next-gen static application security testing (SAST)
 - Poisoned model detection and defense techniques
-- Building a local knowledge base with GUI, chatbot, and workflow support
-
 > Stay tuned as I evolve this home lab into a powerful experimental AI research and development platform!
 
 ## 📄 License
