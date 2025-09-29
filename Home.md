@@ -17,20 +17,20 @@ Creating a home AI lab has always been a dream of mine. With the rise of generat
 ## ✅ Completed Chapters
 
 ### 🏗️ 0. Initials - Hardware Foundation
-- **[0. Initials](0.-Initials.md)** - Building My Home AI Lab with Dell PowerEdge Servers
+- **[0. Initials](https://github.com/VampireDaniel/HomeLab/wiki/0.-Initials)** - Building My Home AI Lab with Dell PowerEdge Servers
   - Hardware setup with Dell PowerEdge R730xd servers
   - 9U rack cabinet configuration
   - Ubuntu installation and BIOS updates
   - Future plans for auto fans and GPU integration
 
 ### 🌐 1. Networking - Secure Infrastructure  
-- **[1. Networking Phase I](1.%20Networking/1.%20Networking%20Phase%20I.md)** - Building a Secure and Extendable Networking Layer
+- **[1. Networking Phase I](https://github.com/VampireDaniel/HomeLab/wiki/1.-Networking-Phase-I)** - Building a Secure and Extendable Networking Layer
   - OpenVPN server setup and configuration
   - Certificate management and security
   - Firewall configuration for VPN access
   - Client configuration and testing
 
-- **[1. Networking Phase II](1.%20Networking/1.%20Networking%20Phase%20II.md)** - Advanced Network Configuration
+- **[1. Networking Phase II](https://github.com/VampireDaniel/HomeLab/wiki/1.-Networking-Phase-II)** - Advanced Network Configuration
   - External network access setup
   - Static routing configuration
   - Final network architecture implementation
@@ -39,7 +39,7 @@ Creating a home AI lab has always been a dream of mine. With the rise of generat
 ## 🔮 Future Plans
 
 ### 🚧 In Progress
-- **[2. AI Foundation](2.%20AI%20Foundation/2.%20AI%20Foundation.md)** - Coming Soon
+- **[2. AI Foundation](https://github.com/VampireDaniel/HomeLab/wiki/2.-AI-Foundation)** - Coming Soon
   - GPU integration and configuration
   - AI framework setup and optimization
   - Model training infrastructure
@@ -49,10 +49,9 @@ Creating a home AI lab has always been a dream of mine. With the rise of generat
 - How I plan to manufacture and train self-developed models for various purposes
 
 ### 🔍 Real AI Use Cases Practice
-- Building a local knowledge base with GUI, chatbot, and workflow support
+- Building a local knowledge base with GUI, chatbot and agent
 - Computer vision models for complex move recognition in specific domains
-- Next-gen static application security testing (SAST)
-- Poisoned model detection and defense techniques
+
 > Stay tuned as I evolve this home lab into a powerful experimental AI research and development platform!
 
 ## 📄 License
