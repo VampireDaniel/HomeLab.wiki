@@ -39,7 +39,7 @@ Creating a home AI lab has always been a dream of mine. With the rise of generat
 ## 🔮 Future Plans
 
 ### 🚧 In Progress
-- **[2. AI Foundation](https://github.com/VampireDaniel/HomeLab/wiki/2.-AI-Foundation)** - Coming Soon
+- **[2. AI Foundation](https://github.com/VampireDaniel/HomeLab/wiki/2.-AI-Foundation)** - In Progress
   - GPU integration and configuration
   - AI framework setup and optimization
   - Model training infrastructure
